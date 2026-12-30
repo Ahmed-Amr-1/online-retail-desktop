@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>800</width><height>600</height></rect>
+  </property>
+  <property name="windowTitle"><string>Online Retail System</string></property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <item>
+     <layout class="QFormLayout" name="loginLayout">
+      <item row="0" column="0"><widget class="QLabel" name="usernameLabel"><property name="text"><string>Username</string></property></widget></item>
+      <item row="0" column="1"><widget class="QLineEdit" name="lineEdit"/></item>
+      <item row="1" column="0"><widget class="QLabel" name="passwordLabel"><property name="text"><string>Password</string></property></widget></item>
+      <item row="1" column="1"><widget class="QLineEdit" name="lineEdit_2"><property name="echoMode"><enum>QLineEdit::Password</enum></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="accountActions">
+      <item><widget class="QPushButton" name="pushButton"><property name="text"><string>Log in</string></property></widget></item>
+      <item><widget class="QPushButton" name="pushButton_2"><property name="text"><string>Register customer</string></property></widget></item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="tableWidget">
+      <property name="selectionBehavior"><enum>QAbstractItemView::SelectRows</enum></property>
+      <property name="selectionMode"><enum>QAbstractItemView::SingleSelection</enum></property>
+      <property name="editTriggers"><set>QAbstractItemView::NoEditTriggers</set></property>
+     </widget>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="catalogActions">
+      <item><widget class="QPushButton" name="pushButton_3"><property name="text"><string>Add product</string></property></widget></item>
+      <item><widget class="QPushButton" name="pushButton_4"><property name="text"><string>Buy selected product</string></property></widget></item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
